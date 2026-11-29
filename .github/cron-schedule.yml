@@ -1,0 +1,4 @@
+schedules:
+  blacklist.yml:
+    - cron: '0 */12 * * *'
+      timezone: 'America/Chicago'
